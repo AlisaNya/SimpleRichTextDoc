@@ -4,6 +4,8 @@ Join segment texts without markup or separators.
 
 **Category:** SimpleRichText · **Type:** Pure (no execution pins) · **Target:** Simple Rich Text Block
 
+<img width="341" height="124" alt="Screenshot_16" src="https://github.com/user-attachments/assets/9dba39e3-a715-4687-bd3a-7d41f5787167" />
+
 ## Pins
 
 | Pin | Type | Direction | Meaning |
