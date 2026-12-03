@@ -4,6 +4,8 @@ Change one segment's font size.
 
 **Category:** SimpleRichText · **Type:** Callable · **Target:** Simple Rich Text Block
 
+<img width="340" height="247" alt="Screenshot_6" src="https://github.com/user-attachments/assets/181b74c1-a703-45a6-abe9-7999face44e2" />
+
 ## Pins
 
 | Pin | Type | Direction | Meaning |
