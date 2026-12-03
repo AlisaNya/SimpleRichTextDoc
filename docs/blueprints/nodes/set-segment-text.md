@@ -4,6 +4,8 @@ Change the text of one segment, retaining its format.
 
 **Category:** SimpleRichText · **Type:** Callable · **Target:** Simple Rich Text Block
 
+<img width="340" height="247" alt="Screenshot_8" src="https://github.com/user-attachments/assets/539e468b-c9c2-4010-9d24-74b0fed99bde" />
+
 ## Pins
 
 | Pin | Type | Direction | Meaning |
