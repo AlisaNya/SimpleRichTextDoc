@@ -19,11 +19,15 @@ First add a Simple Rich Text Block to a Widget Blueprint, enable **Is Variable**
 
 ## Change color or size
 
-Call [Get Segment Count](/blueprints/nodes/get-segment-count) to ensure the index exists, then call [Set Segment Color](/blueprints/nodes/set-segment-color) or [Set Segment Size](/blueprints/nodes/set-segment-size). Indices start at zero; removing a segment changes later indices.
+Call [Get Segment Count](/blueprints/nodes/get-segment-count) to ensure the index exists, 
 
 <img width="331" height="127" alt="Screenshot_14" src="https://github.com/user-attachments/assets/a61bf57c-ba59-4e6d-ba3b-1c1eefe6c22f" />
 
+then call [Set Segment Color](/blueprints/nodes/set-segment-color) 
+
 <img width="343" height="253" alt="Screenshot_7" src="https://github.com/user-attachments/assets/d0270669-d2a7-4fa5-93d9-ad034e4875dc" />
+
+or [Set Segment Size](/blueprints/nodes/set-segment-size). Indices start at zero; removing a segment changes later indices.
 
 <img width="340" height="247" alt="Screenshot_6" src="https://github.com/user-attachments/assets/faf9486c-ce56-47bd-aa93-ab81b16514c8" />
 
@@ -32,7 +36,6 @@ Call [Get Segment Count](/blueprints/nodes/get-segment-count) to ensure the inde
 There is no dedicated Set Segment Font node. Get the widget's read-only **Segments** array, get the struct at the desired index, and copy it. Change its Font and Typeface fields, preserving Color and Size. Pass that struct and index to [Set Segment Format](/blueprints/nodes/set-segment-format). The node preserves the segment's text but replaces all formatting. Confirm the selected typeface exists in the font.
 
 <img width="340" height="250" alt="Screenshot_5" src="https://github.com/user-attachments/assets/fdb00680-4183-4c00-a77d-84e122c5ba0d" />
-
 
 ## Build from one field
 
