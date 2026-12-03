@@ -4,6 +4,8 @@ Remove all segments and refresh the widget.
 
 **Category:** SimpleRichText · **Type:** Callable · **Target:** Simple Rich Text Block
 
+<img width="335" height="171" alt="Screenshot_4" src="https://github.com/user-attachments/assets/bf64ee7a-8e6e-4e42-891b-083aa97cef3d" />
+
 ## Pins
 
 | Pin | Type | Direction | Meaning |
