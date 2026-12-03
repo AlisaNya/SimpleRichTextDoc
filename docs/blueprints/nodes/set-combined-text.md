@@ -4,6 +4,8 @@ Split a text value using the current Segment Separator and replace segment texts
 
 **Category:** SimpleRichText · **Type:** Callable · **Target:** Simple Rich Text Block
 
+<img width="346" height="202" alt="Screenshot_12" src="https://github.com/user-attachments/assets/14d9ac61-24e8-400d-aade-7f3075d7db21" />
+
 ## Pins
 
 | Pin | Type | Direction | Meaning |
