@@ -22,7 +22,9 @@ First add a Simple Rich Text Block to a Widget Blueprint, enable **Is Variable**
 Call [Get Segment Count](/blueprints/nodes/get-segment-count) to ensure the index exists, then call [Set Segment Color](/blueprints/nodes/set-segment-color) or [Set Segment Size](/blueprints/nodes/set-segment-size). Indices start at zero; removing a segment changes later indices.
 
 <img width="331" height="127" alt="Screenshot_14" src="https://github.com/user-attachments/assets/a61bf57c-ba59-4e6d-ba3b-1c1eefe6c22f" />
+
 <img width="343" height="253" alt="Screenshot_7" src="https://github.com/user-attachments/assets/d0270669-d2a7-4fa5-93d9-ad034e4875dc" />
+
 <img width="340" height="247" alt="Screenshot_6" src="https://github.com/user-attachments/assets/faf9486c-ce56-47bd-aa93-ab81b16514c8" />
 
 ## Change font or typeface safely
