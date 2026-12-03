@@ -4,6 +4,8 @@ Replace the complete segment array with supplied values.
 
 **Category:** SimpleRichText · **Type:** Callable · **Target:** Simple Rich Text Block
 
+<img width="342" height="202" alt="Screenshot_10" src="https://github.com/user-attachments/assets/6dd1192d-6103-46d3-87a4-e4824c9c8438" />
+
 ## Pins
 
 | Pin | Type | Direction | Meaning |
