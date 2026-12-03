@@ -41,5 +41,4 @@ There is no dedicated Set Segment Font node. Get the widget's read-only **Segmen
 
 Set Segment Separator to `|` and call [Set Combined Text With Formats](/blueprints/nodes/set-combined-text-with-formats) with `HP: |100` and an array of two format structs. Their Text fields are ignored; the pieces receive the formats in order. See [input modes](/guide/input-modes) for empty pieces and positional behavior.
 
-<img width="367" height="236" alt="Screenshot_13" src="https://github.com/user-attachments/assets/1cb48716-7a4e-470c-975b-e38437c7b1ba" />
-
+<img width="991" height="984" alt="Screenshot_25" src="https://github.com/user-attachments/assets/d5996745-6b56-4561-bca9-99eac1492f66" />
