@@ -4,6 +4,8 @@ Return the number of segments.
 
 **Category:** SimpleRichText · **Type:** Pure (no execution pins) · **Target:** Simple Rich Text Block
 
+<img width="331" height="127" alt="Screenshot_14" src="https://github.com/user-attachments/assets/97cee4ec-3956-4dcd-b87a-8409d7079b0d" />
+
 ## Pins
 
 | Pin | Type | Direction | Meaning |
