@@ -4,6 +4,8 @@ Return the text of one segment.
 
 **Category:** SimpleRichText · **Type:** Pure (no execution pins) · **Target:** Simple Rich Text Block
 
+<img width="340" height="169" alt="Screenshot_15" src="https://github.com/user-attachments/assets/bb7722e6-fe94-46df-9217-c0541d02ea2c" />
+
 ## Pins
 
 | Pin | Type | Direction | Meaning |
