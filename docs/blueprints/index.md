@@ -2,6 +2,8 @@
 
 These nodes operate on a Simple Rich Text Block reference and appear in the **SimpleRichText** category. Callable nodes require an execution wire; pure nodes return a value when evaluated. Segment indices start at zero.
 
+<img width="2011" height="1211" alt="Screenshot_26" src="https://github.com/user-attachments/assets/af25a219-650f-4f34-b4e4-b1479ec479d0" />
+
 ## Text and arrays
 
 - [Set Segments](/blueprints/nodes/set-segments) — Replace the complete segment array with supplied values.
