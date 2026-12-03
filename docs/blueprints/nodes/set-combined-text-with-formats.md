@@ -4,6 +4,8 @@ Split text and apply an array of formats in one call.
 
 **Category:** SimpleRichText · **Type:** Callable · **Target:** Simple Rich Text Block
 
+<img width="367" height="236" alt="Screenshot_13" src="https://github.com/user-attachments/assets/9fe49334-2d1f-46d6-a9e6-ef0d502ceba3" />
+
 ## Pins
 
 | Pin | Type | Direction | Meaning |

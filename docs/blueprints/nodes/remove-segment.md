@@ -4,6 +4,8 @@ Remove one segment and shift later indices down.
 
 **Category:** SimpleRichText · **Type:** Callable · **Target:** Simple Rich Text Block
 
+<img width="332" height="211" alt="Screenshot_3" src="https://github.com/user-attachments/assets/806ac6bb-8966-4f54-b964-b9e45d2a405b" />
+
 ## Pins
 
 | Pin | Type | Direction | Meaning |

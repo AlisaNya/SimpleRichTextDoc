@@ -4,6 +4,8 @@ Replace a segment's color, font, typeface, and size while preserving its text.
 
 **Category:** SimpleRichText · **Type:** Callable · **Target:** Simple Rich Text Block
 
+<img width="340" height="250" alt="Screenshot_5" src="https://github.com/user-attachments/assets/c38b09a0-c18e-4175-9614-a6ca693c52bb" />
+
 ## Pins
 
 | Pin | Type | Direction | Meaning |

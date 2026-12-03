@@ -4,6 +4,8 @@ Change one segment's color.
 
 **Category:** SimpleRichText · **Type:** Callable · **Target:** Simple Rich Text Block
 
+<img width="343" height="253" alt="Screenshot_7" src="https://github.com/user-attachments/assets/78200513-3cfc-416b-9fe2-3aad6dd46a7d" />
+
 ## Pins
 
 | Pin | Type | Direction | Meaning |

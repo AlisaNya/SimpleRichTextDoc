@@ -4,6 +4,8 @@ Append a segment and return its new index.
 
 **Category:** SimpleRichText · **Type:** Callable · **Target:** Simple Rich Text Block
 
+<img width="334" height="218" alt="Screenshot_2" src="https://github.com/user-attachments/assets/3711322f-9fba-4251-9be0-57f3d1715ecd" />
+
 ## Pins
 
 | Pin | Type | Direction | Meaning |

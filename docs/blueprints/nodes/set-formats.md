@@ -4,6 +4,8 @@ Apply formats to existing segments in order, preserving their text.
 
 **Category:** SimpleRichText · **Type:** Callable · **Target:** Simple Rich Text Block
 
+<img width="336" height="205" alt="Screenshot_9" src="https://github.com/user-attachments/assets/1f87caa3-f112-4c17-a2ce-ace868da7d86" />
+
 ## Pins
 
 | Pin | Type | Direction | Meaning |

@@ -4,6 +4,8 @@ Insert a segment at a position, shifting later segments.
 
 **Category:** SimpleRichText · **Type:** Callable · **Target:** Simple Rich Text Block
 
+<img width="346" height="250" alt="Screenshot_1" src="https://github.com/user-attachments/assets/1a4199b0-cf13-4c7b-8091-7c7205490aef" />
+
 ## Pins
 
 | Pin | Type | Direction | Meaning |
