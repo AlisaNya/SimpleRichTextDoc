@@ -2,7 +2,7 @@
 
 These nodes operate on a Simple Rich Text Block reference and appear in the **SimpleRichText** category. Callable nodes require an execution wire; pure nodes return a value when evaluated. Segment indices start at zero.
 
-<img width="2011" height="1211" alt="Screenshot_26" src="https://github.com/user-attachments/assets/af25a219-650f-4f34-b4e4-b1479ec479d0" />
+<img width="1206" height="721" alt="{83424CE3-FD85-486C-9262-8E4B2B068A4E}" src="https://github.com/user-attachments/assets/e8592064-732d-4652-91f1-63cfcf97a2f2" />
 
 ## Text and arrays
 
