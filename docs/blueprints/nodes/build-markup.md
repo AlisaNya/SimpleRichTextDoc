@@ -4,6 +4,8 @@ Generate the rich-text markup for the current segments.
 
 **Category:** SimpleRichText · **Type:** Pure (no execution pins) · **Target:** Simple Rich Text Block
 
+<img width="264" height="109" alt="{A1E00451-4A45-4BF0-BA76-F0D7B5D97592}" src="https://github.com/user-attachments/assets/f0ea8106-4c93-48a4-989f-0f984565f8c1" />
+
 ## Pins
 
 | Pin | Type | Direction | Meaning |
